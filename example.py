@@ -6,3 +6,14 @@ def warm():
 
 def easy():
     print('How much is 2+2?')
+
+
+x = int(input('start funcs?(0 / 1): '))
+
+if x == 1:
+    hello()
+    warm()
+    easy()
+
+
+
